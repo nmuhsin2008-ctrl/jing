@@ -1,0 +1,15 @@
+{
+  "name": "静 Jìng — китайский",
+  "short_name": "静",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1210",
+  "theme_color": "#0d1210",
+  "icons": [
+    { "src": "./seal-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./seal-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./seal.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
